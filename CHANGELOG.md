@@ -15,10 +15,12 @@
 
 ### 发行版文件
 
-| 文件 | 大小 | SHA-256 |
-| --- | --- | --- |
-| `二中枪战1.2.1.exe`（Windows 便携版，Electron 45.8.2 / x64） | 106.31 MB | `7F9A74304EE59D65E86F0A100804D4BA887F626FCA4A4B598A7C8DF5DB903277` |
-| `二中枪战1.2.1-单文件版.html`（离线单文件） | 997,653 B | 见 Release 资产校验 |
+| 本地文件 | Release 资产名 | 大小 | SHA-256 |
+| --- | --- | --- | --- |
+| `二中枪战1.2.1.exe`（Windows 便携版，Electron 45.8.2 / x64） | `ErZhongGunBattle-1.2.1.exe` | 106.31 MB | `7F9A74304EE59D65E86F0A100804D4BA887F626FCA4A4B598A7C8DF5DB903277` |
+| `二中枪战1.2.1-单文件版.html`（离线单文件） | `ErZhongGunBattle-1.2.1-standalone.html` | 997,653 B | 见 Release 页面 |
+
+> 注：GitHub Release 资产名会自动剥离非 ASCII 字符，因此发行资产使用 ASCII 名称；EXE 内部产品名、窗口标题与菜单显示名均为「二中枪战1.2.1」。
 
 ## 1.2.0 — 2026-12-22
 

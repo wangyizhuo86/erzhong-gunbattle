@@ -30,7 +30,7 @@
 
 ### 方式一：Windows 便携版 EXE（推荐）
 
-从 [Releases](../../releases) 下载 `二中枪战1.2.1.exe`，双击运行即可。
+从 [Releases](https://github.com/wangyizhuo86/erzhong-gunbattle/releases/tag/v1.2.1) 下载 `ErZhongGunBattle-1.2.1.exe`（本地文件名 `二中枪战1.2.1.exe`，GitHub Release 资产名使用 ASCII 以兼容下载），双击运行即可。
 
 - 内置 Electron 45.8.2 Chromium 运行时与完整游戏页面，不依赖 Node.js、Edge、联网或安装过程。
 - NSIS 便携包装器会解压到 `%TEMP%\ErZhongGunBattle121` 并自动启动；关闭后可再次双击运行。
