@@ -1,4 +1,4 @@
-const { app, BrowserWindow, Menu, session, dialog } = require("electron");
+const { app, BrowserWindow, Menu, session, dialog, shell } = require("electron");
 const path = require("path");
 const fs = require("fs");
 function plog(x){ if (process.env.ERZHONG_ELECTRON_DEBUG === "1") { try { fs.appendFileSync(path.join(app.getPath("temp"), "erzhong-electron-perm.log"), new Date().toISOString() + " " + x + " | "); } catch (_) {} } }
@@ -27,7 +27,10 @@ function createWindow() {
   });
   Menu.setApplicationMenu(null);
   win.once("ready-to-show", () => { win.show(); win.focus(); });
-  win.webContents.setWindowOpenHandler(() => ({ action: "deny" }));
+  win.webContents.setWindowOpenHandler(({ url }) => {
+    if (url === "https://github.com/wangyizhuo86/erzhong-gunbattle") { shell.openExternal(url); return { action: "deny" }; }
+    return { action: "deny" };
+  });
   win.webContents.on("will-navigate", (event, url) => { if (url !== win.webContents.getURL()) event.preventDefault(); });
   win.webContents.on("before-input-event", (event, input) => {
     if (input.type === "keyDown" && input.key === "F11") { win.setFullScreen(!win.isFullScreen()); event.preventDefault(); }

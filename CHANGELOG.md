@@ -12,13 +12,14 @@
 - 田径场西侧原「陵园小学」占位体块按作者核对重建为 8 排蓝橙阶梯看台 + 橙色雨棚；可进入建筑 18 → 17 栋。
 - 米制尺度校准：层高 3.6 m、踏面 0.28 m、平台深 1.4 m、扶手 1.05 m。
 - 新增 `LICENSE`（MIT）与 `CHANGELOG.md`，补充开源说明与仓库地址。
+- 温馨提示中的开源地址指向 `https://github.com/wangyizhuo86/erzhong-gunbattle`（显示 `wangyizhuo86`，EXE 中点击可在系统浏览器打开）。
 
 ### 发行版文件
 
 | 本地文件 | Release 资产名 | 大小 | SHA-256 |
 | --- | --- | --- | --- |
-| `二中枪战1.2.1.exe`（Windows 便携版，Electron 45.8.2 / x64） | `ErZhongGunBattle-1.2.1.exe` | 106.31 MB | `7F9A74304EE59D65E86F0A100804D4BA887F626FCA4A4B598A7C8DF5DB903277` |
-| `二中枪战1.2.1-单文件版.html`（离线单文件） | `ErZhongGunBattle-1.2.1-standalone.html` | 997,653 B | 见 Release 页面 |
+| `二中枪战1.2.1.exe`（Windows 便携版，Electron 45.8.2 / x64） | `ErZhongGunBattle-1.2.1.exe` | 106.32 MB | `40B7D07BEACA25A766CFD3DB0A4929A345AFE7D2A097C7547E23601A99A4CB16` |
+| `二中枪战1.2.1-单文件版.html`（离线单文件） | `ErZhongGunBattle-1.2.1-standalone.html` | 997,833 B | 见 Release 页面 |
 
 > 注：GitHub Release 资产名会自动剥离非 ASCII 字符，因此发行资产使用 ASCII 名称；EXE 内部产品名、窗口标题与菜单显示名均为「二中枪战1.2.1」。
 
