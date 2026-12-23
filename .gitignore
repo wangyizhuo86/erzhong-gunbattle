@@ -1,0 +1,9 @@
+# Build dependencies and intermediate output
+windows/node_modules/
+windows/dist/
+*.log
+.DS_Store
+
+# Large release binaries are published via GitHub Releases
+二中枪战1.2.1.exe
+二中枪战1.2.1-源码与资源.zip
